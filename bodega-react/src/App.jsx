@@ -1,6 +1,7 @@
 import "./App.css";
 import Producto from "./producto.jsx";
 import Contador from "./contador.jsx"
+import AvisoPan from './AvisoPan';
 
 function App() {
   return (
