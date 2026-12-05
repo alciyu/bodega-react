@@ -16,20 +16,25 @@ function AvisoPan() {
       borderRadius: '8px',
       margin: '10px 0'
     }}>
-      <p>🍞 ¡Atención vecinos! Hoy tenemos el pan más fresco y calientito de la zona. 🍞</p>
-      <button
-        onClick={() => setMostrar(false)}
+            <p style={{ margin: 0, fontSize: '1.1rem' }}>
+        🍞 ¡Atención vecinos de la Bodega Nodi! 🍞 <br />
+        Hoy tenemos <b>oferta especial</b> en el pan francés.
+      </p> {/* <--- ¡ESTA ETIQUETA FALTABA! */}
+
+      <button 
+        onClick={() => setMostrarAviso(false)}
         style={{
-          marginTop: '5px',
-          padding: '5px 10px',
-          cursor: 'pointer',
-          backgroundColor: '#17134a',
-          color: 'white',
+          position: 'absolute',
+          top: '5px',
+          right: '10px',
+          background: 'transparent',
           border: 'none',
-          borderRadius: '4px'
+          cursor: 'pointer',
+          fontSize: '18px',
+          color: '#17134a'
         }}
       >
-        Cerrar Aviso
+        ✖
       </button>
     </div>
   );
