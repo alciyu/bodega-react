@@ -9,12 +9,12 @@ function App() {
           <a href="#pedido">Tu pedido</a>
           <a href="#contacto">Contacto</a>
         </nav>
-        <h1>Bodega Nodi</h1>
+        <h1>la bodeguita Nodi</h1>
         <p className="horario">Abierto todos los días, de 7 a. m. a 10 p. m.</p>
       </header>
 
       <section className="reja">
-        <p id="aviso">Hoy: <b>oferta</b> en leche</p>
+        <p id="aviso">Hoy: <b>oferton</b> en pan de ayer</p>
       </section>
 
       <main className="contenido">
